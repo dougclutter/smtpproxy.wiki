@@ -1,4 +1,4 @@
-[[What is SmtpProxy?|WhatIsSmtpProxy]]
+[[What is SmtpProxy?]]
 
 [[How SmtpProxy Works|HowSmtpProxyWorks]]
 
